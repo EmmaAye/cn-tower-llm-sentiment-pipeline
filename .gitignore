@@ -1,0 +1,58 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+.env/
+.envrc/
+
+# =========================
+# Data files (large)
+# =========================
+data/*
+
+# BUT allow README inside data/
+!data/README.md
+!data/stage2_nlpaug_synonym_balanced.parquet
+# =========================
+# Model files (VERY IMPORTANT)
+# =========================
+models/
+artifacts/
+
+# =========================
+# Outputs (generated results)
+# =========================
+outputs/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE files
+# =========================
+.vscode/
+.idea/
