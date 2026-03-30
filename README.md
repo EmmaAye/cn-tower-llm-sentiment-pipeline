@@ -76,18 +76,23 @@ Trained and evaluated:
 - Validated model reasoning against human interpretation
 
 ---
-
 ## Repository Structure
+
+```text
 cn-tower-llm-sentiment-pipeline/
 ├── README.md
+├── requirements.txt
+├── .gitignore
+│
 ├── notebooks/
-│ ├── 01_synthetic_review_generation.ipynb
-│ ├── 02_model_benchmarking_pipeline.ipynb
-│ ├── 03_ensemble_inference.ipynb
-│ └── 04_shap_explainability.ipynb
+│   ├── 01_synthetic_review_generation.ipynb
+│   ├── 02_model_benchmarking_pipeline.ipynb
+│   ├── 03_ensemble_inference.ipynb
+│   └── 04_shap_explainability.ipynb
+│
+├── data/
 ├── outputs/
 ├── docs/
-└── data/
 
 ---
 
