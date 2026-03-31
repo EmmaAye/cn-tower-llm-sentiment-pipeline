@@ -84,16 +84,23 @@ cn-tower-llm-sentiment-pipeline/
 ├── requirements.txt
 ├── .gitignore
 │
+├── data/
+│   ├── README.md
+│   └── processed/
+│       └── stage2_nlpaug_synonym_balanced.parquet
+│
+├── docs/
+│   └── contribution_note.md
+│
 ├── notebooks/
 │   ├── 01_synthetic_review_generation.ipynb
 │   ├── 02_model_benchmarking_pipeline.ipynb
-│   ├── 03_ensemble_inference.ipynb
-│   └── 04_shap_explainability.ipynb
+│   ├── 03_model_evaluation.ipynb
+│   ├── 04_ensemble_inference.ipynb
+│   └── 05_shap_explainability.ipynb
 │
-├── data/
-├── outputs/
-├── docs/
-
+└── outputs/
+```
 ---
 
 ## Key Techniques
